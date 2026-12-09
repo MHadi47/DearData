@@ -28,7 +28,7 @@ class Legend
     }
 
     // Positioned middle-right alos, representing what each part of the ra ymeans
-    fill(110);
+    fill(70);
     textAlign(RIGHT, TOP);
     text("Angle = time of day\nLength = focus (1-5)\nThickness = energy (1-5)\nColour = study task\nFurther out = later day", width - 25, y + 25);
   }
